@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+<rect width="980" height="560" fill="#0b0714"/>
+<text x="40" y="48" font-family="sans-serif" font-size="26" font-weight="700" fill="#faf5ff">ARA 11xx — agents per theme (99 + hub)</text>
+<rect x="40.0" y="110.0" width="38" height="360.0" rx="9" fill="#f43f5e"/>
+<text x="59.0" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="59.0" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1100</text>
+<rect x="85.4" y="110.0" width="38" height="360.0" rx="9" fill="#fb923c"/>
+<text x="104.4" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="104.4" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1105</text>
+<rect x="130.7" y="110.0" width="38" height="360.0" rx="9" fill="#facc15"/>
+<text x="149.7" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="149.7" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1110</text>
+<rect x="176.1" y="110.0" width="38" height="360.0" rx="9" fill="#a3e635"/>
+<text x="195.1" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="195.1" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1115</text>
+<rect x="221.5" y="110.0" width="38" height="360.0" rx="9" fill="#34d399"/>
+<text x="240.5" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="240.5" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1120</text>
+<rect x="266.8" y="110.0" width="38" height="360.0" rx="9" fill="#22d3ee"/>
+<text x="285.8" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="285.8" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1125</text>
+<rect x="312.2" y="110.0" width="38" height="360.0" rx="9" fill="#38bdf8"/>
+<text x="331.2" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="331.2" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1130</text>
+<rect x="357.6" y="110.0" width="38" height="360.0" rx="9" fill="#818cf8"/>
+<text x="376.6" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="376.6" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1135</text>
+<rect x="402.9" y="110.0" width="38" height="360.0" rx="9" fill="#c084fc"/>
+<text x="421.9" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="421.9" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1140</text>
+<rect x="448.3" y="110.0" width="38" height="360.0" rx="9" fill="#f472b6"/>
+<text x="467.3" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="467.3" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1145</text>
+<rect x="493.7" y="110.0" width="38" height="360.0" rx="9" fill="#f43f5e"/>
+<text x="512.7" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="512.7" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1150</text>
+<rect x="539.1" y="110.0" width="38" height="360.0" rx="9" fill="#fb923c"/>
+<text x="558.1" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="558.1" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1155</text>
+<rect x="584.4" y="110.0" width="38" height="360.0" rx="9" fill="#facc15"/>
+<text x="603.4" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="603.4" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1160</text>
+<rect x="629.8" y="110.0" width="38" height="360.0" rx="9" fill="#a3e635"/>
+<text x="648.8" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="648.8" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1165</text>
+<rect x="675.2" y="110.0" width="38" height="360.0" rx="9" fill="#34d399"/>
+<text x="694.2" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="694.2" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1170</text>
+<rect x="720.5" y="110.0" width="38" height="360.0" rx="9" fill="#22d3ee"/>
+<text x="739.5" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="739.5" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1175</text>
+<rect x="765.9" y="110.0" width="38" height="360.0" rx="9" fill="#38bdf8"/>
+<text x="784.9" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="784.9" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1180</text>
+<rect x="811.3" y="110.0" width="38" height="360.0" rx="9" fill="#818cf8"/>
+<text x="830.3" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="830.3" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1185</text>
+<rect x="856.6" y="110.0" width="38" height="360.0" rx="9" fill="#c084fc"/>
+<text x="875.6" y="100.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">5</text>
+<text x="875.6" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1190</text>
+<rect x="902.0" y="182.0" width="38" height="288.0" rx="9" fill="#f472b6"/>
+<text x="921.0" y="172.0" font-family="sans-serif" font-size="17" font-weight="700" fill="#faf5ff" text-anchor="middle">4</text>
+<text x="921.0" y="492.0" font-family="sans-serif" font-size="12" fill="#c4b5fd" text-anchor="middle">ara1195</text>
+<rect x="40" y="505" width="900" height="8" rx="4" fill="url(#rb)"/><defs><linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#f43f5e"/><stop offset=".25" stop-color="#facc15"/><stop offset=".5" stop-color="#34d399"/><stop offset=".75" stop-color="#38bdf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>
+</svg>
